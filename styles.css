@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e8f5e9; /* Verd molt clar de fons */
+    font-family: Arial, Helvetica, sans-serif;
+}
+.pokemon-card {
+    background-color: #237e0c;   
+    border-radius: 15px;         
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25); 
+    padding: 20px;               
+    width: 320px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.pokemon-image {
+    max-width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+.pokemon-info {
+    background-color: #b1e6b4; /* Verd clar */
+    border-radius: 10px;
+    padding: 15px;
+}
+.pokemon-info {
+    background-color: #a8d69a; /* Verd clar */
+    border-radius: 10px;
+    padding: 15px;
+}
+.pokemon-type {
+    font-weight: bold;
+    margin-bottom: 5px;
+    padding: 5px;
+    border-radius: 5px;
+    color: white;
+}
+.plant {
+    background-color: #66bb6a; /* Verd */
+}
+
+.poison {
+    background-color: #890eac; /* Morat */
+}
+.pokemon-descripció {
+    font-size: 14px;
+    color: rgb(100, 100, 100); /* Gris suau */
+    margin-top: 10px;
+}
